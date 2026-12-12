@@ -1,4 +1,5 @@
 package vn.ptit.tour.qa;
+// Trịnh Xuân Thắng phụ trách. Kiểm tra luồng và kết quả mong đợi của backend.
 
 import com.zaxxer.hikari.HikariDataSource;
 import org.junit.jupiter.api.Test;

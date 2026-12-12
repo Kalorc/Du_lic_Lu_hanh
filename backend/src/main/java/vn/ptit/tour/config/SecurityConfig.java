@@ -1,4 +1,5 @@
 package vn.ptit.tour.config;
+// Trịnh Xuân Thắng phụ trách. Cấu hình thành phần ứng dụng và khởi tạo theo profile.
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import jakarta.servlet.http.HttpServletResponse;

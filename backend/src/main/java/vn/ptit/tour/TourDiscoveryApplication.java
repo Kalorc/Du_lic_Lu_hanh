@@ -1,4 +1,5 @@
 package vn.ptit.tour;
+// Trịnh Xuân Thắng phụ trách. Điểm khởi động ứng dụng Spring Boot.
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

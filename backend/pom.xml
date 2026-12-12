@@ -98,4 +98,5 @@
       </plugin>
     </plugins>
   </build>
+  <!-- Trịnh Xuân Thắng phụ trách. Khai báo dependency và quy trình build/kiểm thử bằng Maven. -->
 </project>

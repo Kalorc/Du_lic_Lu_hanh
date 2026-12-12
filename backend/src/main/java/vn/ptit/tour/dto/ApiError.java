@@ -1,4 +1,5 @@
 package vn.ptit.tour.dto;
+// Trịnh Xuân Thắng phụ trách. Định nghĩa dữ liệu request/response trao đổi qua API.
 
 import com.fasterxml.jackson.annotation.JsonInclude;
 

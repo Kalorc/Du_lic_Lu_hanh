@@ -1,4 +1,5 @@
 package vn.ptit.tour.controller;
+// Trịnh Xuân Thắng phụ trách. Điểm vào HTTP: nhận request, gọi nghiệp vụ và đóng gói response.
 
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;

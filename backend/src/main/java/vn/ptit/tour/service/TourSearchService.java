@@ -1,4 +1,5 @@
 package vn.ptit.tour.service;
+// Trịnh Xuân Thắng phụ trách. Xử lý nghiệp vụ và điều phối truy cập dữ liệu.
 
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;

@@ -1,4 +1,5 @@
 package vn.ptit.tour.security;
+// Trịnh Xuân Thắng phụ trách. Xử lý danh tính, JWT và ngữ cảnh xác thực của request.
 
 import io.jsonwebtoken.Claims;
 import jakarta.servlet.FilterChain;

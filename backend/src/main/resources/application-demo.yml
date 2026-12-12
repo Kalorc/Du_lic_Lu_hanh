@@ -1,3 +1,4 @@
+# Trịnh Xuân Thắng phụ trách. Cấu hình profile demo để chạy ứng dụng trình diễn.
 # Local presentation profile: isolated in-memory data is rebuilt on each start.
 server:
   address: 127.0.0.1

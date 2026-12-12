@@ -1,3 +1,4 @@
+-- Trịnh Xuân Thắng phụ trách. Tạo cấu trúc bảng, khóa và ràng buộc dữ liệu backend.
 -- =====================================================================
 -- MODULE TRA CUU TOUR VA GOI Y TOUR THEO SO THICH
 -- Schema cho H2 (MODE=PostgreSQL). Kieu du lieu theo dac ta ky thuat.

@@ -1,4 +1,5 @@
 package vn.ptit.tour.exception;
+// Trịnh Xuân Thắng phụ trách. Biểu diễn hoặc chuẩn hóa lỗi nghiệp vụ/API.
 
 import jakarta.servlet.http.HttpServletRequest;
 import org.slf4j.Logger;

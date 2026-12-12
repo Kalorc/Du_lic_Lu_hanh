@@ -1,4 +1,5 @@
 package vn.ptit.tour.config;
+// Trịnh Xuân Thắng phụ trách. Cấu hình thành phần ứng dụng và khởi tạo theo profile.
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

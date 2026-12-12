@@ -1,3 +1,4 @@
+-- Trịnh Xuân Thắng phụ trách. Nạp dữ liệu mẫu phục vụ demo và kiểm thử backend.
 -- =====================================================================
 -- Du lieu mau. Moc thoi gian tinh tuong doi theo CURRENT_TIMESTAMP
 -- de booking window luon hop le khi demo.

@@ -1,4 +1,5 @@
 package vn.ptit.tour.security;
+// Trịnh Xuân Thắng phụ trách. Xử lý danh tính, JWT và ngữ cảnh xác thực của request.
 
 import org.springframework.security.core.Authentication;
 import org.springframework.security.core.context.SecurityContextHolder;

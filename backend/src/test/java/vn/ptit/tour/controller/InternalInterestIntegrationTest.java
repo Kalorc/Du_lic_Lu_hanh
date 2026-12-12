@@ -1,4 +1,5 @@
 package vn.ptit.tour.controller;
+// Trịnh Xuân Thắng phụ trách. Điểm vào HTTP: nhận request, gọi nghiệp vụ và đóng gói response.
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;

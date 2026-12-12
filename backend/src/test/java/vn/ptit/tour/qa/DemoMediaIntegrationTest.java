@@ -1,4 +1,5 @@
 package vn.ptit.tour.qa;
+// Trịnh Xuân Thắng phụ trách. Kiểm tra luồng và kết quả mong đợi của backend.
 
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;

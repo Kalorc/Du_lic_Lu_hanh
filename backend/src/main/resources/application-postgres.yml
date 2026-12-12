@@ -1,3 +1,4 @@
+# Trịnh Xuân Thắng phụ trách. Cấu hình kết nối PostgreSQL theo biến môi trường.
 # Use a separately provisioned database. Initialization is opt-in for EMPTY QA/demo databases.
 spring:
   datasource:

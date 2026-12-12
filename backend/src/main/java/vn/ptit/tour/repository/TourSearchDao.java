@@ -1,4 +1,5 @@
 package vn.ptit.tour.repository;
+// Trịnh Xuân Thắng phụ trách. Truy cập dữ liệu lưu trữ phục vụ các luồng nghiệp vụ.
 
 import org.springframework.jdbc.core.namedparam.MapSqlParameterSource;
 import org.springframework.jdbc.core.namedparam.NamedParameterJdbcTemplate;

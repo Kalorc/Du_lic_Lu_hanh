@@ -1,4 +1,5 @@
 package vn.ptit.tour.controller;
+// Trịnh Xuân Thắng phụ trách. Điểm vào HTTP: nhận request, gọi nghiệp vụ và đóng gói response.
 
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
