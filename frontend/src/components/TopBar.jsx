@@ -17,6 +17,7 @@ export default function TopBar() {
             <Icon name="compass" />
             Tra cứu &amp; Gợi ý tour
           </NavLink>
+          {/* Nguyễn Hữu Khánh phụ trách: liên kết điều hướng tới giao diện quản trị nội bộ. */}
           <NavLink to="/admin" className={({ isActive }) => (isActive ? 'active' : '')}>
             <Icon name="lock" />
             Quản trị sở thích

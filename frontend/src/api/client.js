@@ -7,6 +7,7 @@ const BASE = import.meta.env.VITE_API_BASE ?? '/api/v1';
 const TOKEN_KEY = 'tour_discovery_token';
 const USER_KEY = 'tour_discovery_user';
 
+// Nguyễn Hữu Khánh phụ trách (giao diện nội bộ). Quản lý phiên đăng nhập và JWT cho màn hình quản trị.
 export const auth = {
   getToken: () => localStorage.getItem(TOKEN_KEY),
   getUser: () => {
@@ -95,11 +96,11 @@ export const api = {
   // --- API 5: chi tiet tour cong khai
   getTour: (tourId) => request(`/tours/${tourId}`).then((r) => r.data),
 
-  // --- Dang nhap
+  // --- Nguyễn Hữu Khánh phụ trách (giao diện nội bộ): đăng nhập nội bộ (A-FR-07)
   login: (username, password) =>
     request('/auth/login', { method: 'POST', body: { username, password } }).then((r) => r.data),
 
-  // --- API 6, 7: so thich cua phien ban Tour (noi bo)
+  // --- Nguyễn Hữu Khánh phụ trách (giao diện nội bộ): API 6, 7 - xem và gắn sở thích cho phiên bản Tour (A-FR-08)
   getVersionInterests: (versionId) =>
     request(`/internal/tour-versions/${versionId}/interests`, { authenticated: true })
       .then((r) => r.data),
@@ -110,7 +111,7 @@ export const api = {
       authenticated: true,
     }).then((r) => r.data),
 
-  // --- API 8, 9: danh muc so thich (noi bo)
+  // --- Nguyễn Hữu Khánh phụ trách (giao diện nội bộ): API 8, 9 - quản lý danh mục sở thích (A-FR-09)
   listAllInterests: () =>
     request('/internal/interests', { authenticated: true }).then((r) => r.data),
   createInterest: (payload) =>

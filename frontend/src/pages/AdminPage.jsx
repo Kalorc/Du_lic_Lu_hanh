@@ -1,3 +1,4 @@
+// Nguyễn Hữu Khánh phụ trách. Giao diện nội bộ quản trị sở thích Tour: đăng nhập JWT, gắn thẻ sở thích cho phiên bản DRAFT và quản lý danh mục sở thích theo phân quyền (A-FR-07, A-FR-08, A-FR-09, A-BR-09).
 import { useEffect, useState } from 'react';
 import { api, auth } from '../api/client.js';
 import { INTEREST_MAX } from '../constants.js';
@@ -5,7 +6,7 @@ import ErrorNotice from '../components/ErrorNotice.jsx';
 import Icon from '../components/Icon.jsx';
 import Notice from '../components/Notice.jsx';
 
-/** Dang nhap de lay JWT cho cac API noi bo. */
+/** Nguyễn Hữu Khánh phụ trách (A-FR-07 / UC-A09): đăng nhập nội bộ để lấy JWT cho các API quản trị. */
 function LoginForm({ onLoggedIn }) {
   const [username, setUsername] = useState('product01');
   const [password, setPassword] = useState('');
@@ -57,7 +58,7 @@ function LoginForm({ onLoggedIn }) {
   );
 }
 
-/** API 6 + 7: xem va gan lai so thich cho mot phien ban noi dung Tour. */
+/** Nguyễn Hữu Khánh phụ trách (A-FR-08, A-BR-09 / UC-A05, UC-A06): xem và thay thế thẻ sở thích cho phiên bản Tour DRAFT; MANAGER chỉ xem, bản đã công bố bị khóa. */
 function VersionTagEditor({ interests, canEdit }) {
   const [versionId, setVersionId] = useState('215');
   const [data, setData] = useState(null);
@@ -196,7 +197,7 @@ function VersionTagEditor({ interests, canEdit }) {
   );
 }
 
-/** API 8 + 9: quan ly danh muc so thich. */
+/** Nguyễn Hữu Khánh phụ trách (A-FR-09, A-BR-05 / UC-A07, UC-A08): quản lý danh mục sở thích (xem, tạo mới, bật/tắt trạng thái hoạt động). */
 function InterestCatalogEditor({ interests, reload }) {
   const [form, setForm] = useState({ code: '', name: '', description: '', displayOrder: '' });
   const [error, setError] = useState(null);
@@ -342,6 +343,7 @@ function InterestCatalogEditor({ interests, reload }) {
   );
 }
 
+/** Nguyễn Hữu Khánh phụ trách: trang tổng hợp giao diện nội bộ, điều phối phiên đăng nhập và phân quyền hiển thị theo vai trò PRODUCT / MANAGER / ADMIN. */
 export default function AdminPage() {
   const [user, setUser] = useState(auth.getUser());
   const [interests, setInterests] = useState([]);

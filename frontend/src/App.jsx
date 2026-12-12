@@ -12,6 +12,7 @@ export default function App() {
         <Route path="/" element={<Navigate to="/tours" replace />} />
         <Route path="/tours" element={<SearchPage />} />
         <Route path="/tours/:tourId" element={<TourDetailPage />} />
+        {/* Nguyễn Hữu Khánh phụ trách: tuyến đường giao diện quản trị nội bộ. */}
         <Route path="/admin" element={<AdminPage />} />
         <Route path="*" element={<Navigate to="/tours" replace />} />
       </Routes>

@@ -1,3 +1,4 @@
+// Nguyễn Hữu Khánh phụ trách giao diện nội bộ và tiêu chí nghiệp vụ/UAT (phối hợp Nguyễn Trọng Triều kiểm thử). Kiểm thử UI nội bộ: đăng nhập, phân quyền MANAGER/PRODUCT và xử lý thẻ đã tắt (TC21, TC43).
 import { test, expect } from '@playwright/test';
 import fs from 'node:fs/promises';
 import path from 'node:path';

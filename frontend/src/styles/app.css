@@ -542,6 +542,7 @@ tbody tr:last-child td { border-bottom: 0; }
 .pill.closed { background: #ebefec; color: #465b52; }
 .pill.draft { background: var(--warn-soft); color: var(--warn); }
 
+/* Nguyễn Hữu Khánh phụ trách. Kiểu giao diện nội bộ: màn hình đăng nhập, quản trị danh mục sở thích và gắn thẻ phiên bản Tour. */
 .admin-head {
   display: flex;
   align-items: center;
